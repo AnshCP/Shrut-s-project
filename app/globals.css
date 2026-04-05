@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(200 10% 15%);
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(200 10% 15%);
+  --color-primary: hsl(200 100% 50%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-secondary: hsl(200 10% 90%);
+  --color-secondary-foreground: hsl(200 10% 15%);
+  --color-accent: hsl(280 100% 60%);
+  --color-accent-foreground: hsl(0 0% 100%);
+  --color-muted: hsl(200 10% 85%);
+  --color-muted-foreground: hsl(200 5% 45%);
+  --color-border: hsl(200 10% 90%);
+  --color-input: hsl(200 10% 95%);
+}
+
+.dark {
+  --color-background: hsl(200 10% 15%);
+  --color-foreground: hsl(0 0% 95%);
+  --color-card: hsl(200 10% 20%);
+  --color-card-foreground: hsl(0 0% 95%);
+  --color-primary: hsl(200 100% 55%);
+  --color-primary-foreground: hsl(200 10% 15%);
+  --color-secondary: hsl(200 10% 25%);
+  --color-secondary-foreground: hsl(0 0% 95%);
+  --color-accent: hsl(280 100% 65%);
+  --color-accent-foreground: hsl(200 10% 15%);
+  --color-muted: hsl(200 10% 30%);
+  --color-muted-foreground: hsl(200 5% 60%);
+  --color-border: hsl(200 10% 25%);
+  --color-input: hsl(200 10% 22%);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
